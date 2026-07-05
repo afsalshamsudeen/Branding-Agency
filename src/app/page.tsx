@@ -13,6 +13,7 @@ import FAQ from "@/components/sections/FAQ";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/sections/Footer";
 import AgencyStatement from "@/components/sections/AgencyStatement";
+import InstagramShowcase from "@/components/sections/InstagramShowCase/InstagramShowcase";
 
 
 
@@ -63,11 +64,9 @@ if (loading) {
         <AgencyStatement
           align="center"
           words={[
-            { text: "BUILT", direction: "right", distance: 700 },
-            { text: "FOR", direction: "left", distance: 700 },
-            { text: "SCALE", direction: "right", accent: true, distance: 700 },
-            { text: "NOT", direction: "left", distance: 700 },
-            { text: "TO", direction: "right", distance: 700 },
+            { text: "BUILT FOR", direction: "right", distance: 700 },
+            { text: "SCALE", direction: "left", accent: true, distance: 700 },
+            { text: "NOT TO", direction: "right", distance: 700 },
             {
               text: "EXCUSES",
               direction: "left",
@@ -76,7 +75,7 @@ if (loading) {
             },
           ]}
         />
-
+        <InstagramShowcase/>
         <WhyChooseUs />
         <CaseStudies />
 
