@@ -74,13 +74,13 @@ export default function Contact() {
             <div className="flex flex-col gap-6 text-sm font-medium">
               <div>
                 <p className="text-zinc-500 uppercase tracking-wider text-xs mb-1">Direct Line</p>
-                <a href="mailto:growth@vortex-agency.com" className="text-white hover:text-indigo-400 transition-colors text-lg font-heading font-bold">
-                  growth@vortex-agency.com
+                <a href="mailto:growth@brandloop.com" className="text-white hover:text-indigo-400 transition-colors text-lg font-heading font-bold">
+                  growth@brandloop.com
                 </a>
               </div>
               <div>
                 <p className="text-zinc-500 uppercase tracking-wider text-xs mb-1">Location</p>
-                <p className="text-white text-base font-semibold">San Francisco, CA & Remote</p>
+                <p className="text-white text-base font-semibold">Trivandrum, Kerala, India</p>
               </div>
             </div>
           </div>

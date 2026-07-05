@@ -27,10 +27,10 @@ export default function Footer() {
           <div className="flex flex-col gap-6">
             <a href="#" onClick={handleScrollToTop} className="flex items-center gap-2 group">
               <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-indigo-500 via-purple-500 to-cyan-500 flex items-center justify-center font-heading font-extrabold text-white text-sm shadow-[0_0_15px_rgba(99,102,241,0.4)]">
-                V
+                B
               </span>
               <span className="font-heading font-bold text-xl tracking-tight text-white group-hover:text-indigo-400 transition-colors duration-300">
-                VORTEX
+                Brand Loop
               </span>
             </a>
             <p className="text-zinc-500 text-sm font-medium leading-relaxed max-w-xs">
@@ -98,7 +98,7 @@ export default function Footer() {
 
         {/* Bottom footer credit */}
         <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-semibold text-zinc-600">
-          <p>© {new Date().getFullYear()} Vortex Agency LLC. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Brand Loop LLC. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-zinc-400 transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-zinc-400 transition-colors">Terms of Service</a>

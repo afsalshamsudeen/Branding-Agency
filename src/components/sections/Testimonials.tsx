@@ -16,7 +16,7 @@ export default function Testimonials() {
   const testimonials: TestimonialItem[] = [
     {
       id: 1,
-      text: "Vortex completely overhauled our paid acquisition framework. Our CAC dropped 42% in under two months while our media budget doubled. Their attribution dashboards are clean and precise.",
+      text: "Brandloop completely overhauled our paid acquisition framework. Our CAC dropped 42% in under two months while our media budget doubled. Their attribution dashboards are clean and precise.",
       author: "Marcus Vance",
       role: "VP of Growth",
       company: "ApexFin SaaS",
@@ -32,7 +32,7 @@ export default function Testimonials() {
     },
     {
       id: 3,
-      text: "Working with Vortex is like hiring an engineering team for growth. They don't report vanity metrics; they report net-new pipeline numbers. Extremely professional team.",
+      text: "Working with Brandloop is like hiring an engineering team for growth. They don't report vanity metrics; they report net-new pipeline numbers. Extremely professional team.",
       author: "Sarah Jenkins",
       role: "Founder",
       company: "Cypher Security",

@@ -31,7 +31,10 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+  const handleLinkClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    href: string,
+  ) => {
     e.preventDefault();
     setMobileMenuOpen(false);
     const targetElement = document.querySelector(href);
@@ -47,37 +50,95 @@ export default function Navbar() {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as const }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled
-            ? "py-4 bg-[#000000]/80 backdrop-blur-md border-b border-white/10"
-            : "py-6 bg-transparent"
+          scrolled ? "py-4" : "py-6"
         }`}
       >
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           {/* Logo */}
           <a
-            href="#"
-            onClick={(e) => handleLinkClick(e, "#")}
+            href="#home"
+            onClick={(e) => handleLinkClick(e, "#home")}
             className="flex items-center gap-2 group"
           >
             <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#A3FF12] to-zinc-600 flex items-center justify-center font-heading font-extrabold text-black text-sm shadow-[0_0_15px_rgba(163,255,18,0.4)]">
-              V
+              B
             </span>
             <span className="font-heading font-bold text-xl tracking-tight text-white group-hover:text-[#A3FF12] transition-all duration-300">
-              VORTEX
+              Brand Loop
             </span>
           </a>
 
-          {/* Desktop Nav Links */}
-          <div className="hidden md:flex items-center gap-8">
+          {/* Desktop Nav Links - Premium Capsule */}
+          <div
+            className="
+  hidden md:flex
+  items-center
+  gap-1
+
+  px-3
+  py-2
+
+  rounded-full
+  relative
+  overflow-hidden
+
+  bg-[linear-gradient(180deg,rgba(255,255,255,0.08)_0%,rgba(255,255,255,0.02)_100%)]
+
+  backdrop-blur-3xl
+
+  border border-white/15
+
+  shadow-[0_8px_30px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(255,255,255,0.12)]
+"
+          >
             {navLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
                 onClick={(e) => handleLinkClick(e, link.href)}
-                className="relative text-sm text-zinc-400 font-medium hover:text-white transition-colors duration-300 py-2 group"
+                className="
+        relative
+
+        px-5
+        py-2.5
+
+        rounded-full
+
+        text-sm
+        font-medium
+
+        text-zinc-400
+
+        transition-all
+        duration-300
+
+        hover:text-white
+        hover:bg-white/5
+
+        group
+      "
               >
                 {link.label}
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-[#A3FF12] transition-all duration-300 group-hover:w-full" />
+
+                <span
+                  className="
+          absolute
+          left-1/2
+          -bottom-1
+
+          h-[2px]
+          w-0
+
+          -translate-x-1/2
+
+          bg-[#A3FF12]
+
+          transition-all
+          duration-300
+
+          group-hover:w-6
+        "
+                />
               </a>
             ))}
           </div>
@@ -91,7 +152,10 @@ export default function Navbar() {
             >
               <span className="relative z-10 flex items-center gap-2">
                 Let's Talk
-                <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+                <ArrowRight
+                  size={16}
+                  className="group-hover:translate-x-1 transition-transform"
+                />
               </span>
             </a>
           </div>

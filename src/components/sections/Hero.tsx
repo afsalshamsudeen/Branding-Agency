@@ -5,23 +5,29 @@ import { ArrowRight, Play, TrendingUp, Users, Target } from "lucide-react";
 
 export default function Hero() {
   const containerVariants = {
-    hidden: { opacity: 0 },
+    hidden: {},
     visible: {
-      opacity: 1,
       transition: {
-        staggerChildren: 0.15,
-        delayChildren: 0.2,
+        staggerChildren: 0.18,
+        delayChildren: 0.3,
       },
     },
   };
 
   const itemVariants = {
-    hidden: { y: 30, opacity: 0 },
+    hidden: {
+      opacity: 0,
+      y: 60,
+      scale: 0.92,
+      filter: "blur(12px)",
+    },
     visible: {
-      y: 0,
       opacity: 1,
+      y: 0,
+      scale: 1,
+      filter: "blur(0px)",
       transition: {
-        duration: 0.8,
+        duration: 1.2,
         ease: [0.16, 1, 0.3, 1] as const,
       },
     },
@@ -49,7 +55,7 @@ export default function Hero() {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center pt-32 pb-24 overflow-hidden bg-[#000000]">
+    <section className="relative min-h-screen flex items-center justify-center pt-32 pb-24 overflow-hidden bg-[#000000]" id="home">
       {/* Background Grid Accent */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#1f29370a_1px,transparent_1px),linear-gradient(to_bottom,#1f29370a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] z-0" />
 
@@ -76,10 +82,34 @@ export default function Hero() {
 
           {/* Main Headline */}
           <motion.h1
+            whileHover={{
+              scale: 1.01,
+            }}
             variants={itemVariants}
             className="font-heading font-extrabold text-5xl md:text-7xl lg:text-8xl tracking-tight max-w-5xl leading-[1.05] text-gradient mb-8"
           >
-            We Architect <span className="text-gradient-purple">Hyper-Growth</span> For Digital Brands
+            We Architect{" "}
+            <motion.span
+              initial={{
+                opacity: 0,
+                scale: 0.8,
+                filter: "blur(10px)",
+              }}
+              animate={{
+                opacity: 1,
+                scale: 1,
+                filter: "blur(0px)",
+              }}
+              transition={{
+                delay: 0.9,
+                duration: 1,
+                ease: [0.16, 1, 0.3, 1],
+              }}
+              className="text-gradient-purple inline-block"
+            >
+              Hyper-Growth
+            </motion.span>{" "}
+            For Digital Brands
           </motion.h1>
 
           {/* Subheading */}
@@ -87,7 +117,9 @@ export default function Hero() {
             variants={itemVariants}
             className="text-lg md:text-xl text-zinc-400 font-medium max-w-2xl leading-relaxed mb-12"
           >
-            Vortex is an award-winning digital marketing agency. We fuse data-driven performance strategies with world-class design to scale your brand to new heights.
+            Brandloop is an award-winning digital marketing agency. We fuse
+            data-driven performance strategies with world-class design to scale
+            your brand to new heights.
           </motion.p>
 
           {/* CTAs */}
@@ -101,7 +133,10 @@ export default function Hero() {
               className="w-full sm:w-auto px-8 py-4 rounded-full bg-[#A3FF12] text-black font-semibold text-base shadow-[0_0_30px_rgba(163,255,18,0.3)] hover:shadow-[0_0_40px_rgba(163,255,18,0.6)] hover:scale-105 hover:bg-[#b0ff2b] transition-all duration-300 flex items-center justify-center gap-2 group"
             >
               Start Project
-              <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
+              <ArrowRight
+                size={18}
+                className="group-hover:translate-x-1 transition-transform"
+              />
             </a>
             <a
               href="#case-studies"
@@ -114,7 +149,23 @@ export default function Hero() {
 
           {/* Interactive Mockup & Statistics Cards */}
           <motion.div
-            variants={itemVariants}
+            initial={{
+              opacity: 0,
+              scale: 0.9,
+              y: 100,
+              filter: "blur(20px)",
+            }}
+            animate={{
+              opacity: 1,
+              scale: 1,
+              y: 0,
+              filter: "blur(0px)",
+            }}
+            transition={{
+              delay: 1.4,
+              duration: 1.5,
+              ease: [0.16, 1, 0.3, 1],
+            }}
             className="relative w-full max-w-5xl aspect-[16/9] rounded-2xl border border-white/10 bg-[#111111]/40 p-3 backdrop-blur-sm shadow-[0_0_50px_rgba(0,0,0,0.8)]"
           >
             {/* Visual Screen Inner Glass */}
@@ -127,7 +178,7 @@ export default function Hero() {
                   <div className="w-3 h-3 rounded-full bg-green-500/80" />
                 </div>
                 <div className="h-6 w-48 rounded bg-white/5 flex items-center justify-center text-[10px] text-zinc-500 font-mono">
-                  vortex-performance-dashboard.io
+                  brand-loop-performance-dashboard.io
                 </div>
                 <div className="w-6 h-6 rounded-full bg-white/5" />
               </div>
@@ -136,19 +187,25 @@ export default function Hero() {
               <div className="flex-1 flex flex-col justify-end py-8 relative">
                 {/* Simulated Chart Bars */}
                 <div className="h-full w-full flex items-end gap-3 md:gap-4 px-4">
-                  {[45, 60, 52, 78, 65, 85, 70, 95, 80, 110, 100, 125].map((val, idx) => (
-                    <motion.div
-                      key={idx}
-                      initial={{ height: 0 }}
-                      animate={{ height: `${val}%` }}
-                      transition={{ duration: 1.2, delay: 0.8 + idx * 0.05, ease: "easeOut" }}
-                      className={`flex-1 rounded-t-sm bg-gradient-to-t ${
-                        idx === 11
-                          ? "from-[#A3FF12] via-[#00FF87] to-white shadow-[0_0_15px_rgba(163,255,18,0.5)]"
-                          : "from-zinc-800/30 to-[#A3FF12]/50"
-                      }`}
-                    />
-                  ))}
+                  {[45, 60, 52, 78, 65, 85, 70, 95, 80, 110, 100, 125].map(
+                    (val, idx) => (
+                      <motion.div
+                        key={idx}
+                        initial={{ height: 0 }}
+                        animate={{ height: `${val}%` }}
+                        transition={{
+                          duration: 1.2,
+                          delay: 0.8 + idx * 0.05,
+                          ease: "easeOut",
+                        }}
+                        className={`flex-1 rounded-t-sm bg-gradient-to-t ${
+                          idx === 11
+                            ? "from-[#A3FF12] via-[#00FF87] to-white shadow-[0_0_15px_rgba(163,255,18,0.5)]"
+                            : "from-zinc-800/30 to-[#A3FF12]/50"
+                        }`}
+                      />
+                    ),
+                  )}
                 </div>
               </div>
             </div>
@@ -163,8 +220,12 @@ export default function Hero() {
                 <TrendingUp size={24} />
               </div>
               <div>
-                <p className="text-2xl md:text-3xl font-heading font-extrabold text-white">320%</p>
-                <p className="text-[10px] md:text-xs text-zinc-400 font-semibold tracking-wider uppercase">Average ROI Increase</p>
+                <p className="text-2xl md:text-3xl font-heading font-extrabold text-white">
+                  320%
+                </p>
+                <p className="text-[10px] md:text-xs text-zinc-400 font-semibold tracking-wider uppercase">
+                  Average ROI Increase
+                </p>
               </div>
             </motion.div>
 
@@ -178,8 +239,12 @@ export default function Hero() {
                 <Users size={24} />
               </div>
               <div>
-                <p className="text-2xl md:text-3xl font-heading font-extrabold text-white">150M+</p>
-                <p className="text-[10px] md:text-xs text-zinc-400 font-semibold tracking-wider uppercase">Audience Impression</p>
+                <p className="text-2xl md:text-3xl font-heading font-extrabold text-white">
+                  150M+
+                </p>
+                <p className="text-[10px] md:text-xs text-zinc-400 font-semibold tracking-wider uppercase">
+                  Audience Impression
+                </p>
               </div>
             </motion.div>
 
@@ -193,8 +258,12 @@ export default function Hero() {
                 <Target size={24} />
               </div>
               <div>
-                <p className="text-2xl md:text-3xl font-heading font-extrabold text-white">24/7</p>
-                <p className="text-[10px] md:text-xs text-zinc-400 font-semibold tracking-wider uppercase">Real-time Marketing Data</p>
+                <p className="text-2xl md:text-3xl font-heading font-extrabold text-white">
+                  24/7
+                </p>
+                <p className="text-[10px] md:text-xs text-zinc-400 font-semibold tracking-wider uppercase">
+                  Real-time Marketing Data
+                </p>
               </div>
             </motion.div>
           </motion.div>
