@@ -52,30 +52,29 @@ return (
               <AgencyStatement
                 align="alternate"
                 words={[
-                  { text: "CREATIVE", direction: "right" },
-                  { text: "AGENCY", direction: "left" },
-                  { text: "FOR", direction: "right" },
-                  { text: "VISUAL", direction: "left", accent: true },
-                  { text: "BRANDS", direction: "right" },
-                  { text: "& PRODUCTS", direction: "left", accent: true },
+                  { text: "Building", direction: "right" },
+                  { text: "Brands", direction: "left" , accent: true},
+                  { text: "That", direction: "right" },
+                  { text: "Inspire", direction: "left", accent: true },
+                  { text: "Trust", direction: "right" },
+                  { text: "Growth", direction: "left" ,accent: true },
+                  { text: "Loyalty", direction: "right" },
                 ]}
               />
-      
+    
               <TrustedBy />
               <Services />
       
               <AgencyStatement
                 align="center"
                 words={[
-                  { text: "BUILT FOR", direction: "right", distance: 700 },
-                  { text: "SCALE", direction: "left", accent: true, distance: 700 },
-                  { text: "NOT TO", direction: "right", distance: 700 },
-                  {
-                    text: "EXCUSES",
-                    direction: "left",
-                    accent: true,
-                    distance: 700,
-                  },
+                   { text: "Create", direction: "right" },
+                  { text: "Better", direction: "left" , accent: true},
+                  { text: "Stories", direction: "right" },
+                  { text: "Build", direction: "left", accent: true },
+                  { text: "Stronger", direction: "right" },
+                  { text: "Brands", direction: "left" ,accent: true },
+                  { text: "Win Bigger", direction: "right" },
                 ]}
               />
               <InstagramShowcase/>
@@ -85,21 +84,13 @@ return (
               <AgencyStatement
                 align="center"
                 words={[
-                  { text: "STRATEGY", direction: "right", distance: 800 },
-                  { text: "MEETS", direction: "left", distance: 800 },
-                  {
-                    text: "EXECUTION",
-                    direction: "right",
-                    accent: true,
-                    distance: 800,
-                  },
-                  { text: "AND", direction: "left", accent: true, distance: 800 },
-                  {
-                    text: "PERFECTION",
-                    direction: "right",
-                    accent: true,
-                    distance: 800,
-                  },
+                   { text: "Creating", direction: "right" },
+                  { text: "Marketing", direction: "left" , accent: true},
+                  { text: "That", direction: "right" },
+                  { text: "Moves", direction: "left", accent: true },
+                  { text: "People AND", direction: "right" },
+                  { text: "Businesses", direction: "left" ,accent: true },
+                  { text: "Forward", direction: "right" },
                 ]}
               />
       

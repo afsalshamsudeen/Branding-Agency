@@ -64,7 +64,7 @@ const startX =
         tracking-tight
         leading-[0.85]
 
-        text-[4rem]
+        text-[5.2rem]
         sm:text-[6rem]
         md:text-[8rem]
         lg:text-[10rem]
@@ -100,7 +100,7 @@ export default function AgencyStatement({
   return (
     <section
       ref={sectionRef}
-      className="relative bg-black py-32 overflow-hidden"
+      className="relative bg-black py-16 md:py-32 overflow-hidden"
     >
       {/* Grid */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#1f29370a_1px,transparent_1px),linear-gradient(to_bottom,#1f29370a_1px,transparent_1px)] bg-[size:4rem_4rem]" />
