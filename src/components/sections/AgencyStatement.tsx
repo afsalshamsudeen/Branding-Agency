@@ -1,7 +1,8 @@
 "use client";
 
-import { motion, useScroll, useTransform, MotionValue } from "framer-motion";
+import { motion, useScroll, useTransform, MotionValue, useSpring } from "framer-motion";
 import { useRef } from "react";
+
 
 interface AgencyWord {
   text: string;
@@ -33,6 +34,13 @@ function AnimatedWord({
   scrollYProgress,
 }: AnimatedWordProps) {
   // const startX = direction === "left" ? -distance : distance;
+
+    const smoothProgress = useSpring(scrollYProgress,{
+      stiffness:35,
+      damping:25,
+      mass:0.8
+    })
+
 const isMobile =
   typeof window !== "undefined" && window.innerWidth < 768;
 
@@ -43,10 +51,10 @@ const startX =
     ? -actualDistance
     : actualDistance;
 
-  const x = useTransform(scrollYProgress, [0, 0.5, 1], [startX, 0, startX]);
+  const x = useTransform(smoothProgress, [0, 0.5, 1], [startX, 0, startX]);
 
   const opacity = useTransform(
-    scrollYProgress,
+    smoothProgress,
     [0, 0.15, 0.85, 1],
     [0, 1, 1, 0],
   );
@@ -59,6 +67,7 @@ const startX =
         textShadow: accent ? "0 0 25px rgba(163,255,18,.35)" : "none",
       }}
       className={`
+        italic
         font-black
         uppercase
         tracking-tight

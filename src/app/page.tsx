@@ -50,7 +50,7 @@ return (
               <Hero />
       
               <AgencyStatement
-                align="alternate"
+                align="center"
                 words={[
                   { text: "Building", direction: "right" },
                   { text: "Brands", direction: "left" , accent: true},
@@ -68,7 +68,7 @@ return (
               <AgencyStatement
                 align="center"
                 words={[
-                   { text: "Create", direction: "right" },
+                  { text: "Create", direction: "right" },
                   { text: "Better", direction: "left" , accent: true},
                   { text: "Stories", direction: "right" },
                   { text: "Build", direction: "left", accent: true },

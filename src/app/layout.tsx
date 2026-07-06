@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Outfit, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import SmoothScroll from "@/components/sections/SmoothScroll";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -71,6 +72,7 @@ export default function RootLayout({
       className={`${outfit.variable} ${plusJakarta.variable} scroll-smooth`}
     >
       <body className="antialiased bg-[#030303] text-[#f4f4f5] selection:bg-indigo-500/30 selection:text-white">
+      <SmoothScroll/>
         {children}
       </body>
     </html>
