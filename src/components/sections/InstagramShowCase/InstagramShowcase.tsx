@@ -57,14 +57,22 @@ export default function InstagramShowcase() {
       </div>
 
       <motion.div
-        style={{ x }}
-        className="flex gap-8 pl-10 w-max"
+      animate={{
+        x: ["0%", "-50%"],
+      }}
+      transition={{
+        duration: 30,
+        ease: "linear",
+        repeat: Infinity
+      }}
+        className="flex gap-8  w-max"
       >
-        {[...reels, ...reels].map((reel, i) => (
+        {[...reels, ...reels].map((reel, index) => (
           <ReelCard
-            key={i}
+            key={index}
             video={reel.video}
             url={reel.url}
+            index={index}
           />
         ))}
       </motion.div>

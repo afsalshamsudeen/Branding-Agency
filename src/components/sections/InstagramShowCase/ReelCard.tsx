@@ -7,14 +7,20 @@ import { motion } from "framer-motion";
 interface Props {
   video: string;
   url: string;
+  index:number
 }
+const rotation = [-7, 5, -3, 8, -6]
 
-export default function ReelCard({ video, url }: Props) {
+export default function ReelCard({ video, url, index }: Props) {
   return (
     <motion.a
+    initial={{
+      rotate: rotation[index % rotation.length]
+    }}
       whileHover={{
         scale: 1.05,
         rotate: 0,
+        zIndex:20
       }}
       transition={{
         duration: .35,
@@ -22,13 +28,14 @@ export default function ReelCard({ video, url }: Props) {
       href={url}
       target="_blank"
       className="relative shrink-0
-      w-[230px]
-      md:w-[280px]
-      aspect-[9/16]
-      rounded-3xl
+      w-[250px]
+      md:w-[340px]
+      lg:w-[380px]
+      aspect-[1/1.05]
+      rounded-[28px]
       overflow-hidden
       border border-white/10
-      group"
+      group shadow-2xl"
     >
       <video
         src={video}
