@@ -1,7 +1,8 @@
 "use client";
 
 import { ArrowRight, Github, Linkedin, Twitter } from "lucide-react";
-
+import footerLogo from "@/assets/brandlooplogo.png"
+import Image from "next/image";
 export default function Footer() {
   const handleScrollToTop = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
@@ -26,9 +27,10 @@ export default function Footer() {
           {/* Logo & Info column */}
           <div className="flex flex-col gap-6">
             <a href="#" onClick={handleScrollToTop} className="flex items-center gap-2 group">
-              <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-indigo-500 via-purple-500 to-cyan-500 flex items-center justify-center font-heading font-extrabold text-white text-sm shadow-[0_0_15px_rgba(99,102,241,0.4)]">
+              {/* <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-indigo-500 via-purple-500 to-cyan-500 flex items-center justify-center font-heading font-extrabold text-white text-sm shadow-[0_0_15px_rgba(99,102,241,0.4)]">
                 B
-              </span>
+              </span> */}
+              <Image src={footerLogo} alt="brandloop logo" className="size-10 object-contain"/>
               <span className="font-heading font-bold text-xl tracking-tight text-white group-hover:text-indigo-400 transition-colors duration-300">
                 Brand Loop
               </span>

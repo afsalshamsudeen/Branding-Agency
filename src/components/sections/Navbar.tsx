@@ -3,7 +3,8 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ArrowRight } from "lucide-react";
-
+import Image from "next/image";
+import Logo from "@/assets/brandlooplogo.png"
 interface NavLink {
   label: string;
   href: string;
@@ -60,9 +61,10 @@ export default function Navbar() {
             onClick={(e) => handleLinkClick(e, "#home")}
             className="flex items-center gap-2 group"
           >
-            <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#A3FF12] to-zinc-600 flex items-center justify-center font-heading font-extrabold text-black text-sm shadow-[0_0_15px_rgba(163,255,18,0.4)]">
+            {/* <span className="w-8 h-8 rounded-lg bg-gradient-to-tr from-[#A3FF12] to-zinc-600 flex items-center justify-center font-heading font-extrabold text-black text-sm shadow-[0_0_15px_rgba(163,255,18,0.4)]">
               B
-            </span>
+            </span> */}
+            <Image src={Logo} alt="brandloop logo" className="size-10 object-contain"/>
             <span className="font-heading font-bold text-xl tracking-tight text-white group-hover:text-[#A3FF12] transition-all duration-300">
               Brand Loop
             </span>
