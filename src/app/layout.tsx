@@ -4,6 +4,7 @@ import "@fontsource-variable/outfit";
 import "@fontsource-variable/plus-jakarta-sans";
 import "./globals.css";
 import SmoothScroll from "@/components/sections/SmoothScroll";
+import WhatsAppFloat from "@/ui/WhatsAppFloat/WhatsAppFloat";
 
 export const metadata: Metadata = {
   title: "Brand Loop | Modern Digital Marketing Agency",
@@ -62,6 +63,7 @@ export default function RootLayout({
       <body className="antialiased bg-[#030303] text-[#f4f4f5] selection:bg-indigo-500/30 selection:text-white">
         <SmoothScroll />
         {children}
+        <WhatsAppFloat/>
       </body>
     </html>
   );
