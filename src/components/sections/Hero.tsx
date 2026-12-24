@@ -1,5 +1,6 @@
 "use client";
 
+import SocialDock from "@/ui/Social Dock/SocialDock";
 import { motion } from "framer-motion";
 import { ArrowRight, Play, TrendingUp, Users, Target } from "lucide-react";
 
@@ -72,13 +73,13 @@ export default function Hero() {
           className="text-center flex flex-col items-center"
         >
           {/* Subtle Accent Pill */}
-          <motion.div
+          {/* <motion.div
             variants={itemVariants}
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass border border-white/10 mb-8 text-xs font-semibold text-zinc-300 tracking-wider uppercase bg-white/5"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-[#A3FF12] animate-pulse" />
             Empowering Hyper-Growth Brands
-          </motion.div>
+          </motion.div> */}
 
           {/* Main Headline */}
           <motion.h1
@@ -123,6 +124,13 @@ export default function Hero() {
           </motion.p>
 
           {/* CTAs */}
+          <motion.div
+            variants={itemVariants}
+            className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8 w-full sm:w-auto"
+          >
+          <SocialDock/>
+          </motion.div>
+
           <motion.div
             variants={itemVariants}
             className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-24 w-full sm:w-auto"
