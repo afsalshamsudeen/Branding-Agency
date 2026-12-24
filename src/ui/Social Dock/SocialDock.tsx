@@ -10,11 +10,11 @@ type Social = {
 };
 
 const socials: Social[] = [
-  { name: "WhatsApp", icon: "whatsapp", url: "https://wa.me/YOUR_NUMBER" },
-  { name: "Call", icon: "phone", url: "tel:+91XXXXXXXXXX" },
-  { name: "Facebook", icon: "facebook", url: "https://facebook.com/YOUR_PAGE" },
-  { name: "Instagram", icon: "instagram", url: "https://instagram.com/YOUR_PAGE" },
-  { name: "X", icon: "x", url: "https://x.com/YOUR_PAGE" },
+  { name: "WhatsApp", icon: "whatsapp", url: "https://wa.me/918138890370" },
+  { name: "Call", icon: "phone", url: "tel:+918138890370" },
+  { name: "Facebook", icon: "facebook", url: "https://www.facebook.com/profile.php?id=61591328671132" },
+  { name: "Instagram", icon: "instagram", url: "https://instagram.com/_brand_loop" },
+  { name: "X", icon: "x", url: "https://x.com/brandloop__" },
 ];
 
 const icons: Record<Exclude<Social["icon"], "phone">, ReactNode> = {
