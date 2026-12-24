@@ -33,11 +33,15 @@
     50% { transform: translateY(-15px) scale(1.05) rotate(-10deg); }
   }
 }
-
+/* 
 :root {
   color-scheme: dark;
+} */
+:root {
+  color-scheme: dark;
+  --font-outfit: "Outfit Variable", sans-serif;
+  --font-plus-jakarta: "Plus Jakarta Sans Variable", sans-serif;
 }
-
 body {
   background-color: #000000;
   color: #ffffff;
